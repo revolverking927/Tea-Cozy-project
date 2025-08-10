@@ -1,0 +1,144 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 22px;
+    color: seashell;
+    background-color: black;
+    opacity: 0.9;
+   
+}
+
+/* Navigation bar */
+header {
+  background-color: black;
+  border-bottom: 1px solid seashell;
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  margin: 0 auto;
+  padding: 10px;
+}
+
+li {
+  font-family: 'Oswald', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  text-transform: uppercase;
+  display: inline;
+  width: 80px;
+  padding: 10px;
+  margin: 10px auto;
+}
+
+#logo {
+    padding: 10px;
+}
+
+#logo img {
+    height: 50px;
+    margin: 0 auto; 
+}
+
+a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Banner */
+#banner {
+    height: 700px;
+    width: 1200px;
+    background-image: url("../images/img-mission-background.webp");
+    background-size: cover;
+    background-position: center;
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#banner_title {
+    background-color: black;
+    width: 100%;
+}
+
+
+/* Middle */
+
+.Title {
+    text-align: center;
+    margin-top: 100px;
+}
+
+#container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 600px;
+    width: 1200px;
+    margin: auto;
+}
+
+.item img {
+    height: 200px;
+    width: 300px;
+    padding: 0 10px;
+}
+
+figcaption {
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* End */
+
+#locations {
+    padding-top: 50px;
+}
+
+#end {
+    height: 500px;
+    width: 1200px;
+
+    background-image: url("../images/img-locations-background.webp");
+    background-position: center;
+    background-size: cover;
+    margin: 0 auto;
+
+    
+}
+
+#holder {
+    width: 1020px;
+    margin: 0 auto;
+    display: flex;
+    flex: wrap ;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+.object {
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+}
+
+/* footer */
+
+footer {
+    text-align: left;
+}
